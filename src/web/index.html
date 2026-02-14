@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SainTV | Checkout</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background-effects">
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+    </div>
+
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-play-circle"></i> Sain<span>TV</span>
+        </div>
+        <nav>
+            <a href="#" class="active">Planos</a>
+            <a href="https://wa.me/5591984565451" target="_blank"><i class="fa-brands fa-whatsapp"></i> Suporte</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>O Melhor do <span class="highlight">Entretenimento</span></h1>
+            <p>Filmes, Séries e Esportes em 4K sem travamentos.</p>
+        </section>
+
+        <!-- New Feature Showcase -->
+        <section class="showcase">
+            <div class="feature-card">
+                <i class="fa-solid fa-film icon-glow"></i>
+                <h3>Filmes e Séries</h3>
+                <p>lançamentos do cinema e todas as plataformas de streaming em um só lugar.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fa-solid fa-futbol icon-glow"></i>
+                <h3>Esportes 4K</h3>
+                <p>Campeonatos nacionais e internacionais, lutas e corridas ao vivo.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fa-solid fa-tv icon-glow"></i>
+                <h3>+2.000 Canais</h3>
+                <p>Todos os canais abertos e fechados liberados na sua grade.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fa-solid fa-mobile-screen icon-glow"></i>
+                <h3>Multi-Telas</h3>
+                <p>Assista na Smart TV, Celular, TV Box ou Computador.</p>
+            </div>
+        </section>
+
+        <!-- Streaming Platforms Showcase -->
+        <section class="streaming-showcase">
+            <h2>As Melhores <span class="highlight">Plataformas</span></h2>
+            <div class="platform-grid">
+                <!-- Red Stream (Netflix-ish) -->
+                <div class="platform-card red-theme">
+                    <div class="logo-abstract red-n">N</div>
+                    <p>Séries e Filmes do Momento</p>
+                </div>
+
+                <!-- Blue Smile (Prime-ish) -->
+                <div class="platform-card blue-theme">
+                    <div class="logo-abstract blue-smile">
+                        <i class="fa-solid fa-arrow-right-long"></i>
+                    </div>
+                    <p>Originais e Exclusivos</p>
+                </div>
+
+                <!-- Purple Geo (HBO-ish) -->
+                <div class="platform-card purple-theme">
+                    <div class="logo-abstract purple-geo">HBO</div>
+                    <p>Cinema e Super Produções</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Plans Section -->
+        <section class="plans-container">
+
+            <!-- Plan 1 -->
+            <div class="card" onclick="selectPlan('1 Tela', 30)">
+                <div class="card-header">
+                    <h3>Padrão</h3>
+                    <div class="price">R$ 30<span>/mês</span></div>
+                </div>
+                <ul class="features">
+                    <li><i class="fa-solid fa-check"></i> 1 Tela Simultânea</li>
+                    <li><i class="fa-solid fa-check"></i> Canais 4K/FHD</li>
+                    <li><i class="fa-solid fa-check"></i> Filmes e Séries</li>
+                    <li><i class="fa-solid fa-check"></i> Esportes Ao Vivo</li>
+                </ul>
+                <button class="btn-select">Escolher</button>
+            </div>
+
+            <!-- Plan 2 (Featured) -->
+            <div class="card featured" onclick="selectPlan('2 Telas', 60)">
+                <div class="badge">MAIS VENDIDO</div>
+                <div class="card-header">
+                    <h3>Duplo</h3>
+                    <div class="price">R$ 60<span>/mês</span></div>
+                </div>
+                <ul class="features">
+                    <li><i class="fa-solid fa-check"></i> <strong>2 Telas</strong> Simultâneas</li>
+                    <li><i class="fa-solid fa-check"></i> Canais 4K/FHD</li>
+                    <li><i class="fa-solid fa-check"></i> Filmes e Séries</li>
+                    <li><i class="fa-solid fa-check"></i> Esportes Ao Vivo</li>
+                </ul>
+                <button class="btn-select">Escolher</button>
+            </div>
+
+            <!-- Plan 3 -->
+            <div class="card" onclick="selectPlan('3 Telas', 90)">
+                <div class="card-header">
+                    <h3>Família</h3>
+                    <div class="price">R$ 90<span>/mês</span></div>
+                </div>
+                <ul class="features">
+                    <li><i class="fa-solid fa-check"></i> <strong>3 Telas</strong> Simultâneas</li>
+                    <li><i class="fa-solid fa-check"></i> Canais 4K/FHD</li>
+                    <li><i class="fa-solid fa-check"></i> Filmes e Séries</li>
+                    <li><i class="fa-solid fa-check"></i> Esportes Ao Vivo</li>
+                </ul>
+                <button class="btn-select">Escolher</button>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- Checkout Modal -->
+    <div id="checkoutModal" class="modal-overlay hidden">
+        <div class="modal">
+            <button class="close-btn" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></button>
+
+            <div class="modal-header">
+                <h2>Finalizar Assinatura</h2>
+                <p id="selectedPlanDisplay">Plano Selecionado: -</p>
+            </div>
+
+            <form id="checkoutForm" onsubmit="generatePix(event)">
+                <div class="input-group">
+                    <label>Seu Nome</label>
+                    <input type="text" id="name" placeholder="Ex: Eduardo Martins" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Seu WhatsApp</label>
+                    <input type="tel" id="whatsapp" placeholder="(11) 99999-9999" required>
+                </div>
+
+                <div class="summary">
+                    <span>Total a pagar:</span>
+                    <strong class="highlight-text" id="totalDisplay">R$ 0,00</strong>
+                </div>
+
+                <button type="submit" class="btn-pay">
+                    <i class="fa-brands fa-pix"></i> Gerar PIX
+                </button>
+            </form>
+
+            <div id="pixResult" class="pix-area hidden">
+                <p>Escaneie o QR Code abaixo:</p>
+                <!-- API Placeholder for QR Code -->
+                <img id="pixQrImage" src="" alt="QR Code PIX">
+
+                <div class="copypaste">
+                    <input type="text" id="pixCopiaCola" readonly>
+                    <button onclick="copyPix()"><i class="fa-regular fa-copy"></i></button>
+                </div>
+                <p class="instruction">Após pagar, envie o comprovante no WhatsApp!</p>
+
+                <a id="btnSendProof" href="#" target="_blank" class="btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> Enviar Comprovante
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="pix.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
